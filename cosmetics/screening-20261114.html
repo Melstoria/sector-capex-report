@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="화장품 · 초기 스크리닝 (2026-11-14)">
+<title>화장품 · 초기 스크리닝 (2026-11-14)</title>
+<style>
+:root{--bg:#fcfcfb;--ink:#1a1a1a;--muted:#5f5e5a;--line:#e4e3df;--card:#fff;--accent:#8a3b52;--note:#f6efe9}
+@media (prefers-color-scheme: dark){:root{--bg:#14171d;--ink:#e6e7ea;--muted:#9aa1ad;--line:#2c313b;--card:#1b1f27;--accent:#e08aa2;--note:#24202a;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;line-height:1.6;font-size:15px}
+main{max-width:1080px;margin:0 auto;padding:16px max(16px,env(safe-area-inset-left,0px)) 32px}
+h1{font-size:1.6rem;margin:.6em 0 .4em} h2{font-size:1.25rem;margin:1.8em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+h3{font-size:1.05rem;margin:1.4em 0 .4em} a{color:var(--accent)} code{font-size:.88em;background:var(--note);padding:0 4px;border-radius:4px}
+.doc-note{background:var(--note);border-left:3px solid var(--accent);padding:10px 14px;border-radius:6px;font-size:.9rem;color:var(--muted)}
+.tbl{overflow-x:auto;margin:.6em 0 1.2em} table{border-collapse:collapse;font-size:.86rem;min-width:100%}
+th,td{border-bottom:1px solid var(--line);padding:6px 8px;vertical-align:top;text-align:left} th{background:var(--card);white-space:nowrap}
+td{font-variant-numeric:tabular-nums} ul,ol{padding-left:1.3em}
+</style>
+<style>.gh-bar a{color:var(--ink)}</style>
+</head>
+<body>
+<nav class="gh-bar" style="max-width:1080px;margin:0 auto;padding:12px max(16px,env(safe-area-inset-left,0px)) 0;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.84rem"><a href="../">← 업종 목록</a><a href="./">본 보고서</a><a href="charts.html">종목별 차트</a><a href="bm.html">제조 5사 사업모델 비교</a><a href="screening-20261118.html">초기 스크리닝 (2026-11-18, 3Q26 반영)</a><b>초기 스크리닝 (2026-11-14)</b></nav>
+<main><p class="doc-note">하네스로 옮기기 전의 첫 스크리닝 기록입니다. 독립 검수 전 단계라 최신 숫자·결론은 본 보고서를 기준으로 보세요.</p>
+<h1>화장품 섹터 스크리닝 — CAPEX 사이클 그룹 분류 (2026-11-14)</h1>
+<ul>
+<li>주가 기준일 2026-11-13 종가(FinanceDataReader). 실적·OCF·CAPEX는 DART 연결재무(fnlttSinglAcntAll) 기준이고, 증설 계획은 DART 시설투자·유형자산 취득 공시 원문에서 가져왔다.</li>
+<li><strong>컨센서스(26E→27E 매출·영업이익 성장률)는 사용자 결정으로 뺐다.</strong> 표의 해당 열은 "제외"로 적었다.</li>
+<li>3Q26 분기보고서 제출 기한이 오늘(11/14)이라 한국콜마·펌텍코리아·아모레퍼시픽 등은 아직 DART에 없다. 이 종목들은 2Q26까지만 반영했다.</li>
+</ul>
+<h2>0. 스크리닝 결과 — 엄격 기준 통과 0개</h2>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>조건</th>
+<th>정의</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>유니버스</td>
+<td>브랜드·ODM·OEM·용기·원료·수출유통, 시가총액 1,000억 원 이상 → 25종목. 지주사(아모레퍼시픽홀딩스·콜마홀딩스·코스맥스비티아이)와 의료 미용기기(클래시스·원텍·파마리서치)는 뺐다</td>
+</tr>
+<tr>
+<td>RS/거래대금</td>
+<td>6M·12M 지수 대비 초과수익이 모두 플러스(KOSPI 종목은 KS11, KOSDAQ 종목은 KQ11과 비교)이고, 6M 하루 평균 거래대금 30억 원 이상</td>
+</tr>
+<tr>
+<td>분기실적</td>
+<td>최근 분기 매출·영업이익 YoY가 플러스이고, 최근 3개 분기 YoY에 역성장이 없음</td>
+</tr>
+<tr>
+<td>OCF</td>
+<td>2023→2024→2025 연간 OCF가 해마다 늘고, 2026 누적(3Q 또는 H1) OCF도 YoY 플러스</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>25종목 중 세 조건을 모두 통과한 종목은 없다.</strong> OCF 조건 하나만 못 맞춘 종목은 <strong>코스맥스·한국콜마·코스메카코리아</strong>이고, 두 조건을 못 맞춘 종목 중 RS가 가장 강한 곳은 <strong>펌텍코리아</strong>다. 아래 그룹 분류는 이 4종목('관찰' 등급)에 적용했다. 전 종목 탈락 사유는 부록에 있다.</p>
+<blockquote>
+<p>시장 맥락: 지수가 2026년 5월 고점 이후 KOSPI −32%, KOSDAQ −42% 조정을 받았다. 그래서 6M 초과수익은 방어적인 종목에서 크게 나온다. 12M 초과수익을 같이 봐야 한다.</p>
+</blockquote>
+<hr />
+<h2>그룹 A — 선투자 완료형(수확기)</h2>
+<h3>1. 핵심 수치 비교표</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>종목(구분)</th>
+<th style="text-align: right;">시총(억)</th>
+<th>RS: 6M / 12M 초과수익, 거래대금</th>
+<th style="text-align: center;">26E→27E 매출</th>
+<th style="text-align: center;">26E→27E 영익</th>
+<th>OCF 추이(억)</th>
+<th>CAPEX 23 / 24 / 25 / 26누적(억), 매출 대비</th>
+<th>26~27 공시 투자</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>한국콜마(ODM)</strong></td>
+<td style="text-align: right;">24,290</td>
+<td>+36%p / +6%p, 378억/일</td>
+<td style="text-align: center;">제외</td>
+<td style="text-align: center;">제외</td>
+<td>1,122 → 2,154(+92%) → 2,914(+35%); 26H1 786(−35% YoY)</td>
+<td>1,068 / <strong>2,472</strong> / 1,640 / H1 360 (5.0% → <strong>10.1%</strong> → 6.0% → 2.3%)</td>
+<td>자회사 HK이노엔 내용고형제 증설 970억(2026.05~2028.01, 의약품 부문). 화장품 쪽은 에치엔지 화장품사업 영업양수 195억(2026.03)뿐</td>
+</tr>
+<tr>
+<td>펌텍코리아(용기) ※2개 조건 탈락</td>
+<td style="text-align: right;">9,164</td>
+<td><strong>+118%p / +60%p</strong>, 48억/일</td>
+<td style="text-align: center;">제외</td>
+<td style="text-align: center;">제외</td>
+<td>385 → 582(+51%) → 612(+5%); 26H1 308(−1% YoY)</td>
+<td>281 / <strong>489</strong> / 477 / H1 173 (9.9% → <strong>14.5%</strong> → 12.8% → 8.3%)</td>
+<td>없음. 2023 건물 87억, 2024 토지 254억 취득 후 신규 공시 없음</td>
+</tr>
+</tbody>
+</table></div>
+<h3>2. 종목별 핵심 요약</h3>
+<ul>
+<li><strong>한국콜마</strong>: 2Q26 매출 8,613억(YoY +18%, QoQ +18%), 영업이익 1,103억(YoY +50%, QoQ +40%). 영업이익률은 10.1%에서 <strong>12.8%(+2.7%p)</strong>로 올랐고, 영업이익 증가율이 매출 증가율의 2.8배다. CAPEX/매출이 2024년 10.1%에서 2026 상반기 2.3%로 떨어져 H1 FCF가 <strong>+426억</strong>(OCF 786 − CAPEX 360)이다. 단, 연결 실적에 HK이노엔(의약품)이 섞여 있고, 그 증설(970억)이 2027년 연결 CAPEX를 다시 올린다.</li>
+<li><strong>펌텍코리아</strong>: 2Q26 매출 1,168억(YoY +11%, QoQ +27%), 영업이익 217억(YoY +11%, QoQ +67%), 영업이익률 18.5%. 하지만 1Q26 매출 +0.0%, 영업이익 −3.5% YoY로 정체해 분기실적 조건에서 탈락했다. CAPEX/매출은 14.5% → 8.3%로 내려가 H1 FCF <strong>+135억</strong>이다. 레버리지는 2Q부터 다시 보이지만 이익률 개선폭(+0.1%p YoY)은 아직 작다.</li>
+</ul>
+<hr />
+<h2>그룹 B — 신규/추가 투자형(확장기)</h2>
+<h3>1. 핵심 수치 비교표</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>종목(구분)</th>
+<th style="text-align: right;">시총(억)</th>
+<th>RS: 6M / 12M 초과수익, 거래대금</th>
+<th style="text-align: center;">26E→27E 매출</th>
+<th style="text-align: center;">26E→27E 영익</th>
+<th>OCF 추이(억)</th>
+<th>CAPEX 23 / 24 / 25 / 26누적(억), 매출 대비</th>
+<th>26~27 공시 투자</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>코스맥스(ODM)</strong></td>
+<td style="text-align: right;">31,835</td>
+<td><strong>+63%p</strong> / +11%p, 257억/일</td>
+<td style="text-align: center;">제외</td>
+<td style="text-align: center;">제외</td>
+<td>2,310 → 730(−68%) → 867(+19%); 26 3Q누적 639(+23% YoY)</td>
+<td>863 / 1,649 / 1,870 / 3Q <strong>2,571</strong>(+84% YoY) (4.9% → 7.6% → 7.8% → <strong>10.9%</strong>)</td>
+<td>평택 공장 증축 605억(2026.06~<strong>2027.01</strong>, 생산능력 확충). 판교 사옥 1,175억(잔금 <strong>2027.01</strong>)</td>
+</tr>
+<tr>
+<td><strong>코스메카코리아(ODM)</strong></td>
+<td style="text-align: right;">9,708</td>
+<td>+49%p / <strong>+54%p</strong>, 121억/일</td>
+<td style="text-align: center;">제외</td>
+<td style="text-align: center;">제외</td>
+<td>420 → 695(+66%) → 550(−21%); 26 3Q누적 270(−22% YoY)</td>
+<td>186 / 487 / 614 / 3Q 430 (3.9% → 9.3% → 9.6% → 6.5%)</td>
+<td>오창공장 토지·건물 양수 640억(기준일 <strong>2026.12.24</strong>). 생산능력 확대 1,360억(2026.09~<strong>2030.12</strong>, 자기자본의 40%). 판교 R&amp;D 612억은 2025.05 완료</td>
+</tr>
+</tbody>
+</table></div>
+<h3>2. 종목별 핵심 요약</h3>
+<ul>
+<li><strong>코스맥스</strong>: 3Q26 매출 8,758억(YoY <strong>+50%</strong>, QoQ +10%), 영업이익 833억(YoY <strong>+95%</strong>, QoQ +13%). 영업이익률은 7.3%에서 9.5%(+2.2%p)로 올랐다. 분기 YoY 매출 성장률이 +16% → +28% → +50%로 3개 분기 연속 빨라졌다. 다만 3Q 누적 FCF가 <strong>−1,933억</strong>(OCF 639 − CAPEX 2,571)이다. 2027년 1월에 평택 증축과 사옥 잔금이 몰려 있어, 감가상각이 늘기 전까지만 이익률이 유리한 구간이다.</li>
+<li><strong>코스메카코리아</strong>: 3Q26 매출 2,476억(YoY +36%, QoQ +9%)인데 영업이익은 272억(YoY <strong>+0.1%</strong>, QoQ −15%)에 그쳤다. 영업이익률은 14.9%에서 11.0%로 <strong>3.9%p 하락</strong>했다. 매출 대비 CAPEX 비중이 10% 가까이 유지되는 가운데 오창 양수와 1,360억 증설이 겹친다. 3Q 누적 FCF는 <strong>−160억</strong>이다. 증설이 가동되기 전까지는 이익률 희석 구간이다.</li>
+</ul>
+<hr />
+<h2>3. 종합 결론</h2>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>비교</th>
+<th>그룹 A(한국콜마·펌텍)</th>
+<th>그룹 B(코스맥스·코스메카)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>최근 분기 영익 YoY</td>
+<td>+50%, +11%</td>
+<td>+95%, +0%</td>
+</tr>
+<tr>
+<td>영업이익률 변화(YoY)</td>
+<td>+2.7%p, +0.1%p</td>
+<td>+2.2%p, −3.9%p</td>
+</tr>
+<tr>
+<td>CAPEX/매출 (2024 → 2026 누적)</td>
+<td>10.1% → 2.3%, 14.5% → 8.3%</td>
+<td>7.6% → 10.9%, 9.3% → 6.5%(공시분 대기)</td>
+</tr>
+<tr>
+<td>2026 누적 FCF</td>
+<td><strong>+426억, +135억</strong></td>
+<td><strong>−1,933억, −160억</strong></td>
+</tr>
+<tr>
+<td>2027 추가 투자</td>
+<td>화장품 쪽은 거의 없음(콜마 연결은 의약품 증설 있음)</td>
+<td>코스맥스 1,780억(2027.01 집중), 코스메카 2,000억(~2030)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>수치 매력도</strong>: 이익 성장 속도는 그룹 B(코스맥스)가 가장 빠르다. 현금흐름과 이익률 개선의 질은 그룹 A가 낫다. 그룹 B는 2027년에 감가상각과 투자 현금유출이 겹쳐 FCF 회복이 늦어진다.</li>
+<li><strong>Top Picks(관찰 등급 안에서, 실적 가시성·현금흐름 기준)</strong>
+  1. <strong>한국콜마</strong>: OCF가 3년 연속 늘었고(+92%, +35%), 영업이익률 +2.7%p 개선, CAPEX가 정점을 지나 FCF가 플러스다. 탈락 사유는 2026 상반기 OCF −35%(운전자본 추정) 하나다. 3Q26 OCF가 회복되는지 확인하는 것이 첫 점검 항목이다.
+  2. <strong>코스맥스</strong>: 4개 종목 중 분기 모멘텀(매출 +50%, 영익 +95%)과 6M RS(+63%p)가 가장 강하다. 2026 누적 OCF도 +23%로 늘었다. 다만 FCF가 마이너스여서 현금흐름 측면 순위는 2위로 둔다.
+  3. <strong>펌텍코리아(조건부)</strong>: RS는 가장 강하고(+118%p / +60%p) CAPEX도 줄고 있다. 하지만 1Q26 실적 정체, 하루 거래대금 48억, OCF 정체(+5%, −1%)를 같이 봐야 한다. 3Q26이 2Q의 반등을 이어가는지 확인해야 한다.</li>
+<li>코스메카코리아는 매출 성장(+36%)에도 이익률이 3.9%p 떨어졌고 대규모 증설이 남아 있어 이번 기준에서는 후순위로 둔다.</li>
+</ul>
+<blockquote>
+<p>이 문서는 정해진 조건으로 공시 수치를 걸러낸 결과이고 매매 권유가 아니다. 26E·27E 컨센서스를 넣으면 성장률 가속 조건으로 다시 판정해야 한다.</p>
+</blockquote>
+<hr />
+<h2>부록 A. 전 종목 판정표 (탈락 조건 적은 순)</h2>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>종목</th>
+<th>구분</th>
+<th style="text-align: right;">시총(억)</th>
+<th style="text-align: right;">6M 거래대금(억/일)</th>
+<th style="text-align: right;">초과수익 6M / 12M</th>
+<th style="text-align: center;">최근분기</th>
+<th style="text-align: right;">매출 YoY / QoQ</th>
+<th style="text-align: right;">영익 YoY / QoQ</th>
+<th style="text-align: right;">OCF 23→24→25(억)</th>
+<th style="text-align: right;">OCF 누적 YoY</th>
+<th>탈락 조건</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>코스맥스</td>
+<td>ODM</td>
+<td style="text-align: right;">31,835</td>
+<td style="text-align: right;">257</td>
+<td style="text-align: right;">+63% / +11%</td>
+<td style="text-align: center;">3Q26</td>
+<td style="text-align: right;">+50% / +10%</td>
+<td style="text-align: right;">+95% / +13%</td>
+<td style="text-align: right;">2,310 → 730 → 867</td>
+<td style="text-align: right;">+23% (3Q누적)</td>
+<td>OCF</td>
+</tr>
+<tr>
+<td>한국콜마</td>
+<td>ODM</td>
+<td style="text-align: right;">24,290</td>
+<td style="text-align: right;">378</td>
+<td style="text-align: right;">+36% / +6%</td>
+<td style="text-align: center;">2Q26</td>
+<td style="text-align: right;">+18% / +18%</td>
+<td style="text-align: right;">+50% / +40%</td>
+<td style="text-align: right;">1,122 → 2,154 → 2,914</td>
+<td style="text-align: right;">-35% (H1누적)</td>
+<td>OCF</td>
+</tr>
+<tr>
+<td>코스메카코리아</td>
+<td>ODM</td>
+<td style="text-align: right;">9,708</td>
+<td style="text-align: right;">121</td>
+<td style="text-align: right;">+49% / +54%</td>
+<td style="text-align: center;">3Q26</td>
+<td style="text-align: right;">+36% / +9%</td>
+<td style="text-align: right;">+0% / -15%</td>
+<td style="text-align: right;">420 → 695 → 550</td>
+<td style="text-align: right;">-22% (3Q누적)</td>
+<td>OCF</td>
+</tr>
+<tr>
+<td>에이피알</td>
+<td>브랜드</td>
+<td style="text-align: right;">88,354</td>
+<td style="text-align: right;">1,078</td>
+<td style="text-align: right;">-14% / -42%</td>
+<td style="text-align: center;">3Q26</td>
+<td style="text-align: right;">+100% / +1%</td>
+<td style="text-align: right;">+67% / -16%</td>
+<td style="text-align: right;">1,078 → 791 → 3,410</td>
+<td style="text-align: right;">-71% (3Q누적)</td>
+<td>RS/거래대금, OCF</td>
+</tr>
+<tr>
+<td>아모레퍼시픽</td>
+<td>브랜드</td>
+<td style="text-align: right;">73,818</td>
+<td style="text-align: right;">346</td>
+<td style="text-align: right;">+31% / -27%</td>
+<td style="text-align: center;">2Q26</td>
+<td style="text-align: right;">+17% / +4%</td>
+<td style="text-align: right;">+59% / -7%</td>
+<td style="text-align: right;">3,482 → 3,345 → 5,838</td>
+<td style="text-align: right;">-20% (H1누적)</td>
+<td>RS/거래대금, OCF</td>
+</tr>
+<tr>
+<td>실리콘투</td>
+<td>유통</td>
+<td style="text-align: right;">15,738</td>
+<td style="text-align: right;">365</td>
+<td style="text-align: right;">-3% / -21%</td>
+<td style="text-align: center;">3Q26</td>
+<td style="text-align: right;">+42% / +5%</td>
+<td style="text-align: right;">+10% / -16%</td>
+<td style="text-align: right;">-185 → 601 → 11</td>
+<td style="text-align: right;">– (3Q누적)</td>
+<td>RS/거래대금, OCF</td>
+</tr>
+<tr>
+<td>달바글로벌</td>
+<td>브랜드</td>
+<td style="text-align: right;">15,170</td>
+<td style="text-align: right;">359</td>
+<td style="text-align: right;">-12% / -57%</td>
+<td style="text-align: center;">2Q26</td>
+<td style="text-align: right;">+46% / +9%</td>
+<td style="text-align: right;">+62% / +5%</td>
+<td style="text-align: right;">– → 158 → 685</td>
+<td style="text-align: right;">+53% (H1누적)</td>
+<td>RS/거래대금, OCF</td>
+</tr>
+<tr>
+<td>펌텍코리아</td>
+<td>용기</td>
+<td style="text-align: right;">9,164</td>
+<td style="text-align: right;">48</td>
+<td style="text-align: right;">+118% / +60%</td>
+<td style="text-align: center;">2Q26</td>
+<td style="text-align: right;">+11% / +27%</td>
+<td style="text-align: right;">+11% / +67%</td>
+<td style="text-align: right;">385 → 582 → 612</td>
+<td style="text-align: right;">-1% (H1누적)</td>
+<td>OCF, 분기실적</td>
+</tr>
+<tr>
+<td>한국화장품제조</td>
+<td>OEM</td>
+<td style="text-align: right;">2,640</td>
+<td style="text-align: right;">118</td>
+<td style="text-align: right;">+52% / -20%</td>
+<td style="text-align: center;">2Q26</td>
+<td style="text-align: right;">+32% / +36%</td>
+<td style="text-align: right;">+29% / +63%</td>
+<td style="text-align: right;">123 → 196 → 363</td>
+<td style="text-align: right;">-27% (H1누적)</td>
+<td>RS/거래대금, OCF</td>
+</tr>
+<tr>
+<td>마녀공장</td>
+<td>브랜드</td>
+<td style="text-align: right;">2,275</td>
+<td style="text-align: right;">44</td>
+<td style="text-align: right;">+21% / +14%</td>
+<td style="text-align: center;">2Q26</td>
+<td style="text-align: right;">-19% / -4%</td>
+<td style="text-align: right;">-15% / -58%</td>
+<td style="text-align: right;">94 → 181 → 111</td>
+<td style="text-align: right;">– (H1누적)</td>
+<td>OCF, 분기실적</td>
+</tr>
+<tr>
+<td>잇츠한불</td>
+<td>브랜드</td>
+<td style="text-align: right;">2,257</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">+15% / -41%</td>
+<td style="text-align: center;">2Q26</td>
+<td style="text-align: right;">+33% / +16%</td>
+<td style="text-align: right;">+86% / +7%</td>
+<td style="text-align: right;">186 → 234 → 281</td>
+<td style="text-align: right;">-59% (H1누적)</td>
+<td>RS/거래대금, OCF</td>
+</tr>
+<tr>
+<td>현대바이오랜드</td>
+<td>원료</td>
+<td style="text-align: right;">1,074</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">+24% / +5%</td>
+<td style="text-align: center;">2Q26</td>
+<td style="text-align: right;">+16% / +5%</td>
+<td style="text-align: right;">+28% / +36%</td>
+<td style="text-align: right;">56 → 46 → 195</td>
+<td style="text-align: right;">+179% (H1누적)</td>
+<td>RS/거래대금, OCF</td>
+</tr>
+<tr>
+<td>LG생활건강</td>
+<td>브랜드</td>
+<td style="text-align: right;">34,069</td>
+<td style="text-align: right;">197</td>
+<td style="text-align: right;">+17% / -53%</td>
+<td style="text-align: center;">2Q26</td>
+<td style="text-align: right;">+3% / +5%</td>
+<td style="text-align: right;">+88% / -5%</td>
+<td style="text-align: right;">6,591 → 5,276 → 4,464</td>
+<td style="text-align: right;">+34% (H1누적)</td>
+<td>RS/거래대금, OCF, 분기실적</td>
+</tr>
+<tr>
+<td>케어젠</td>
+<td>원료</td>
+<td style="text-align: right;">15,121</td>
+<td style="text-align: right;">54</td>
+<td style="text-align: right;">-30% / -32%</td>
+<td style="text-align: center;">3Q26</td>
+<td style="text-align: right;">+8% / -2%</td>
+<td style="text-align: right;">-27% / +37%</td>
+<td style="text-align: right;">286 → 135 → 186</td>
+<td style="text-align: right;">+69% (3Q누적)</td>
+<td>RS/거래대금, OCF, 분기실적</td>
+</tr>
+<tr>
+<td>네오팜</td>
+<td>브랜드</td>
+<td style="text-align: right;">3,462</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">+54% / +52%</td>
+<td style="text-align: center;">2Q26</td>
+<td style="text-align: right;">– / –</td>
+<td style="text-align: right;">– / –</td>
+<td style="text-align: right;">233 → 186 → 284</td>
+<td style="text-align: right;">– (H1누적)</td>
+<td>RS/거래대금, OCF, 분기실적</td>
+</tr>
+<tr>
+<td>브이티</td>
+<td>브랜드</td>
+<td style="text-align: right;">3,248</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">+6% / -37%</td>
+<td style="text-align: center;">3Q26</td>
+<td style="text-align: right;">+25% / +5%</td>
+<td style="text-align: right;">+23% / +39%</td>
+<td style="text-align: right;">315 → 871 → 497</td>
+<td style="text-align: right;">-23% (3Q누적)</td>
+<td>RS/거래대금, OCF, 분기실적</td>
+</tr>
+<tr>
+<td>애경산업</td>
+<td>브랜드</td>
+<td style="text-align: right;">2,649</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">+3% / -58%</td>
+<td style="text-align: center;">3Q26</td>
+<td style="text-align: right;">+12% / -2%</td>
+<td style="text-align: right;">-145% / -173%</td>
+<td style="text-align: right;">506 → 248 → 410</td>
+<td style="text-align: right;">-502% (3Q누적)</td>
+<td>RS/거래대금, OCF, 분기실적</td>
+</tr>
+<tr>
+<td>씨앤씨인터내셔널</td>
+<td>ODM</td>
+<td style="text-align: right;">2,429</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">+9% / -28%</td>
+<td style="text-align: center;">2Q26</td>
+<td style="text-align: right;">-1% / +4%</td>
+<td style="text-align: right;">-82% / -46%</td>
+<td style="text-align: right;">228 → 442 → 267</td>
+<td style="text-align: right;">-42% (H1누적)</td>
+<td>RS/거래대금, OCF, 분기실적</td>
+</tr>
+<tr>
+<td>에이블씨엔씨</td>
+<td>브랜드</td>
+<td style="text-align: right;">2,109</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">-7% / -46%</td>
+<td style="text-align: center;">3Q26</td>
+<td style="text-align: right;">-3% / -11%</td>
+<td style="text-align: right;">– / -38%</td>
+<td style="text-align: right;">242 → 53 → 356</td>
+<td style="text-align: right;">-84% (3Q누적)</td>
+<td>RS/거래대금, OCF, 분기실적</td>
+</tr>
+<tr>
+<td>클리오</td>
+<td>브랜드</td>
+<td style="text-align: right;">1,879</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">+18% / -2%</td>
+<td style="text-align: center;">3Q26</td>
+<td style="text-align: right;">-4% / -8%</td>
+<td style="text-align: right;">+62% / -34%</td>
+<td style="text-align: right;">357 → 173 → 132</td>
+<td style="text-align: right;">+262% (3Q누적)</td>
+<td>RS/거래대금, OCF, 분기실적</td>
+</tr>
+<tr>
+<td>아이패밀리에스씨</td>
+<td>브랜드</td>
+<td style="text-align: right;">1,585</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">+38% / -22%</td>
+<td style="text-align: center;">2Q26</td>
+<td style="text-align: right;">+2% / +7%</td>
+<td style="text-align: right;">-5% / +85%</td>
+<td style="text-align: right;">47 → -93 → 430</td>
+<td style="text-align: right;">-84% (H1누적)</td>
+<td>RS/거래대금, OCF, 분기실적</td>
+</tr>
+<tr>
+<td>오가닉티코스메틱</td>
+<td>브랜드</td>
+<td style="text-align: right;">1,511</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">-15% / -63%</td>
+<td style="text-align: center;">2Q26</td>
+<td style="text-align: right;">+57% / +80%</td>
+<td style="text-align: right;">– / –</td>
+<td style="text-align: right;">-0 → -2 → -3</td>
+<td style="text-align: right;">+33% (H1누적)</td>
+<td>RS/거래대금, OCF, 분기실적</td>
+</tr>
+<tr>
+<td>잉글우드랩</td>
+<td>ODM</td>
+<td style="text-align: right;">1,216</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">-7% / -32%</td>
+<td style="text-align: center;">3Q26</td>
+<td style="text-align: right;">-25% / -25%</td>
+<td style="text-align: right;">-100% / -100%</td>
+<td style="text-align: right;">0 → 0 → 0</td>
+<td style="text-align: right;">+0% (3Q누적)</td>
+<td>RS/거래대금, OCF, 분기실적</td>
+</tr>
+<tr>
+<td>제닉</td>
+<td>OEM</td>
+<td style="text-align: right;">1,134</td>
+<td style="text-align: right;">59</td>
+<td style="text-align: right;">+3% / -14%</td>
+<td style="text-align: center;">2Q26</td>
+<td style="text-align: right;">+100% / +68%</td>
+<td style="text-align: right;">+83% / +193%</td>
+<td style="text-align: right;">-3 → 3 → 206</td>
+<td style="text-align: right;">-195% (H1누적)</td>
+<td>RS/거래대금, OCF, 분기실적</td>
+</tr>
+<tr>
+<td>청담글로벌</td>
+<td>유통</td>
+<td style="text-align: right;">1,057</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">+47% / -7%</td>
+<td style="text-align: center;">2Q26</td>
+<td style="text-align: right;">+58% / +36%</td>
+<td style="text-align: right;">-53% / -24%</td>
+<td style="text-align: right;">-109 → -86 → -218</td>
+<td style="text-align: right;">– (H1누적)</td>
+<td>RS/거래대금, OCF, 분기실적</td>
+</tr>
+</tbody>
+</table></div>
+<p>주의
+- 3Q26이 없는 종목(최근분기=2Q26)은 2Q26 YoY·QoQ와 H1 누적 OCF로 판정했다.
+- 잉글우드랩·오가닉티코스메틱은 DART 재무가 외화 단위라 억 원 환산값이 맞지 않는다. 둘 다 거래대금 조건으로 이미 탈락했다.
+- 네오팜은 2026 분기 연결재무가 DART API로 조회되지 않았다(거래대금 13억으로 이미 탈락).
+- 기준값이 음수이면(적자, OCF 마이너스) 성장률이 의미가 없어 OCF 조건은 탈락으로 처리했다.</p>
+<h2>부록 B. 재현 방법</h2>
+<p><code>cd semi_universe\cosmetics_screen
+..\tracker\.venv\Scripts\python rs.py                    # 시총·RS·거래대금 → data/rs.csv
+..\tracker\.venv\Scripts\python fetch_dart.py            # 실적·OCF·CAPEX → data/dart_long.csv
+..\tracker\.venv\Scripts\python analyze.py               # 판정 → data/screen.csv
+..\tracker\.venv\Scripts\python fetch_capex_filings.py   # 시설투자 공시 목록 → data/capex_filings.csv
+..\tracker\.venv\Scripts\python read_filings.py 접수번호  # 공시 원문 핵심 칸</code></p>
+<p>주요 공시 접수번호: 코스맥스 20261102800544(평택 증축), 20251230800565(판교 사옥) / 한국콜마 20260521800376(자회사 증설), 20260130800295(영업양수) / 코스메카코리아 20260909900323(1,360억), 20260605000279(오창공장) / 펌텍코리아 20240422900417, 20230731900062</p></main>
+<footer style="max-width:1080px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px)) 40px;font-size:.78rem;color:var(--muted)">투자 권유가 아닙니다. 숫자는 DART 공시·KRX 주가(FinanceDataReader)·증권사 컨센서스(네이버 금융 기업정보)를 기준일 기준으로 계산했고, 독립 검수를 거쳤습니다. 컨센서스는 시장 기대이며 사실이 아닙니다.</footer>
+</body>
+</html>
